@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>极客寰宇 100 天派对｜报名</title><style>*{box-sizing:border-box}body{margin:0;background:#0a1733;color:#172742;font:1rem/1.55 system-ui,sans-serif}main{width:min(100% - 32px,530px);margin:28px auto 40px}.top{color:#fff;padding:14px 4px 22px}.mark{letter-spacing:.21em;font-weight:750;color:#facf7c;font-size:.84rem}.tag{display:inline-block;border:1px solid #d3aa61;border-radius:18px;padding:3px 10px;margin-top:10px;color:#ffdf9e;font-size:.88rem}h1{font-size:clamp(1.6rem,6.5vw,2.65rem);line-height:1.18;margin:.4em 0}p{margin:.5em 0}.place{color:#e2e8f2}section{background:#fffaf0;border-radius:22px;padding:clamp(18px,5vw,30px)}h2{margin:0;font-size:1.32rem}label{display:block;margin-top:14px;font-weight:650}em{font-size:.8rem;font-weight:400;font-style:normal;color:#536175;margin-left:6px}input:not([type=hidden]),select{display:block;font:inherit;border:1px solid #9aa5b3;background:#fff;color:#172742;border-radius:10px;padding:10px;width:100%;margin-top:5px;min-height:46px}input:focus,select:focus,button:focus{outline:3px solid #4169a9;outline-offset:2px}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fine{font-size:.89rem;color:#44546a;margin:15px 0}.hide{position:absolute;left:-10000px}.error{color:#971818;font-weight:700}button{border:0;border-radius:11px;background:#172d50;color:white;padding:12px;font:inherit;font-weight:700;width:100%;min-height:48px}footer{color:#c0cce2;text-align:center;font-size:.85rem;margin:16px 0}</style><main><header class="top"><div class="mark">GEEK NEXUS</div><div class="tag">DAY 100</div><h1>极客寰宇 100 天派对</h1><p>一起做点有趣的事。</p><p class="place">2026 年 12 月 30 日<br>上海市徐汇区苍梧路 12 号</p></header><section><h2>报名信息</h2><p id="result" role="status"></p><p class="fine">只需填写姓名，其余可以留空。</p><form method="post" action="https://geeknexus-100day-rsvp.geekcelia.chatgpt.site/rsvp"><label>姓名<em>必填</em><input name="name" maxlength="60" placeholder="怎么称呼你？" required autocomplete="name"></label><label>公司<em>选填</em><input name="company" maxlength="120" placeholder="也可以填工作室或学校" ></label><label>岗位<em>选填</em><input name="role" maxlength="120" placeholder="你现在负责什么？" ></label><label>专业或擅长领域<em>选填</em><input name="specialty" maxlength="120" placeholder="比如 AI、游戏、设计" ></label><div class="row"><label>星座<em>选填</em><select name="zodiac"><option value="">请选择</option><option>白羊座</option><option>金牛座</option><option>双子座</option><option>巨蟹座</option><option>狮子座</option><option>处女座</option><option>天秤座</option><option>天蝎座</option><option>射手座</option><option>摩羯座</option><option>水瓶座</option><option>双鱼座</option></select></label><label>MBTI<em>选填</em><select name="mbti"><option value="">请选择</option><option>INTJ</option><option>INTP</option><option>ENTJ</option><option>ENTP</option><option>INFJ</option><option>INFP</option><option>ENFJ</option><option>ENFP</option><option>ISTJ</option><option>ISFJ</option><option>ESTJ</option><option>ESFJ</option><option>ISTP</option><option>ISFP</option><option>ESTP</option><option>ESFP</option></select></label></div><label class="hide" aria-hidden="true">请留空<input name="website" tabindex="-1" autocomplete="off"></label><input type="hidden" name="request_id"><p class="fine">提交的信息仅用于本次活动报名和接待，由主办方查看，不公开名单。</p><button type="submit" disabled>提交报名</button><noscript><p>请<a href="https://geeknexus-100day-rsvp.geekcelia.chatgpt.site">打开备用报名页</a>填写。</p></noscript></form></section><footer>极客寰宇 · Geek Nexus</footer></main><script>(() => {
+  const form=document.querySelector('form'), result=document.querySelector('#result');
+  const button=form.querySelector('button');
+  if(!globalThis.crypto?.randomUUID){
+    result.textContent='当前浏览器无法提交，请直接打开备用报名页。';
+    const link=document.createElement('a');link.href=new URL('/',form.action).href;link.textContent='打开备用报名页';result.after(link);return;
+  }
+  form.elements.request_id.value=crypto.randomUUID();
+  button.disabled=false;
+  form.addEventListener('submit',async (event)=>{
+    event.preventDefault();
+    if(button.disabled)return;
+    button.disabled=true;
+    result.textContent='正在提交…';
+    try {
+      const r=await fetch(form.action,{method:'POST',body:new URLSearchParams(new FormData(form)),credentials:'omit',redirect:'error'});
+      if(r.status!==204){
+        const d=await r.json().catch(()=>({}));
+        throw new Error(d.message||'暂时没能提交，请稍后重试。');
+      }
+      result.textContent='已收到报名！具体到场时间和楼层请以主办方通知为准。';
+      form.hidden=true;
+      document.querySelector('h2').textContent='报名成功';
+      result.scrollIntoView({block:'center'});
+    }catch(e){
+      result.textContent=(e instanceof TypeError)?'网络连接失败，填写的信息仍保留，可以再提交一次。':e.message;
+      button.disabled=false;
+    }
+  });
+})();
+</script></html>
