@@ -1,118 +1,99 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#070915"><meta name="description" content="极客寰宇的 2026 圣诞特别企划，点亮一棵极光圣诞树。">
-<title>极客寰宇 · 2026 圣诞夜</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f9f3">
+<meta name="description" content="极客寰宇的 2026 圣诞贺卡。一个安静的冬日，点亮一棵小树。">
+<title>圣诞快乐 · 极客寰宇</title>
 <style>
-:root{color-scheme:dark;--ink:#faf6ef;--muted:#b8c0dd;--ice:#86f4d7;--gold:#ffdb9a;--bg:#070915}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+:root{color-scheme:light;--ink:#28493d;--muted:#52665c;--line:#d9e3d9;--paper:#f8f9f3}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.shell{width:min(1100px,calc(100% - 76px));margin:auto;min-height:100svh;display:flex;flex-direction:column}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px 0;color:var(--muted);font-size:.77rem}
+header{min-height:72px;border-bottom:1px solid var(--line)}
 a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
-a:focus-visible,button:focus-visible{outline:2px solid var(--ice);outline-offset:5px}
-.page{min-height:100svh;max-width:1480px;margin:auto;padding:0 clamp(20px,5.2vw,80px)}
-header{min-height:76px;border-bottom:1px solid #93a2d72c;display:flex;justify-content:space-between;align-items:center;gap:14px}
-.brand{font-weight:750;letter-spacing:.16em;font-size:.84rem;white-space:nowrap}.brand b{color:var(--ice);margin-right:.6em}
-.edition,.eyebrow,.caption{font:600 .73rem/1.5 ui-monospace,monospace;letter-spacing:.18em;color:var(--muted)}
-main{display:grid;grid-template-columns:minmax(235px,.78fr) minmax(0,1.35fr);align-items:center;min-height:calc(100svh - 146px);gap:clamp(12px,2.5vw,42px);padding:28px 0}
-.eyebrow{color:var(--ice);display:flex;align-items:center;gap:10px;margin:0 0 19px}.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
-h1{font:500 clamp(3rem,6.3vw,6.55rem)/.89 Georgia,"Times New Roman",serif;letter-spacing:-.063em;margin:0 0 15px}
-.year{color:var(--gold);font:500 clamp(1.8rem,3.7vw,3.35rem)/1 Georgia,serif;letter-spacing:.13em}
-.desc{color:#d7ddf1;max-width:27ch;font-size:clamp(1rem,1.6vw,1.15rem);margin:23px 0}
-.controls{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-button{font:inherit;cursor:pointer}
-#light{min-height:48px;padding:10px 18px;border:1px solid var(--ice);background:var(--ice);color:#081923;font-weight:760;border-radius:9px;box-shadow:0 0 26px #75f8d339}
-#light[aria-pressed=true]{background:#13283c;color:var(--ice)}
-#motion{min-height:48px;background:none;border:1px solid #93a2d76a;border-radius:9px;color:#dfe8fa;padding:10px 12px}
-#status{font-size:.86rem;color:var(--muted);margin:.8rem 0 0;min-height:1.5em}
-.stage{position:relative;margin:0;height:clamp(410px,67svh,745px);overflow:hidden;isolation:isolate;border-radius:25px;border:1px solid #5057886e;background:radial-gradient(ellipse at 64% 22%,#234566 0,transparent 48%),radial-gradient(ellipse at 70% 60%,#223757 0,#10182d 47%,#080d1f 80%)}
-.stage:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 44px #040617b3;border-radius:inherit}
-canvas{width:100%;height:100%;display:block}
-figcaption{position:absolute;inset:auto 18px 15px;display:flex;justify-content:space-between;gap:10px;z-index:1;color:#cdd7ed}
-footer{min-height:68px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #93a2d72c;color:var(--muted);font-size:.8rem}
-@media(max-width:700px){header{min-height:61px}.edition{letter-spacing:.08em}.page{padding:0 17px}main{grid-template-columns:1fr;gap:18px;min-height:0;padding:25px 0}.stage{height:clamp(330px,57svh,530px);border-radius:19px}h1{font-size:clamp(2.8rem,10vw,4.1rem)}h1 br{display:none}h1 br:after{content:" "}.desc{margin:14px 0;max-width:none}.eyebrow{margin-bottom:10px}.year{font-size:1.55rem}figcaption{font-size:.63rem;letter-spacing:.11em}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+.brand{color:#305447;font-size:.82rem;font-weight:720;letter-spacing:.13em;display:inline-flex;gap:8px;align-items:center;white-space:nowrap}
+.brand svg{width:15px;height:15px}
+.edition{letter-spacing:.13em;white-space:nowrap}
+main{flex:1;display:grid;grid-template-columns:minmax(260px,.82fr) minmax(0,1.18fr);grid-template-areas:"intro art" "action art";align-content:center;align-items:center;column-gap:clamp(14px,4vw,66px);row-gap:25px;padding:clamp(30px,7vh,85px) 0}
+.intro{grid-area:intro;align-self:end}.action{grid-area:action;align-self:start}
+time{font:500 .75rem/1.3 ui-monospace,monospace;letter-spacing:.2em;color:var(--muted)}
+h1{margin:.38em 0 .09em;font-size:clamp(2.7rem,6.2vw,5.8rem);line-height:1.02;letter-spacing:-.055em;font-weight:540;font-family:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif}
+.en{margin:0;font:italic clamp(1.12rem,2.15vw,1.6rem)/1.5 Georgia,serif;color:#587465}
+.wish{color:var(--muted);margin:1em 0 0;max-width:24em}
+button{font:650 .92rem/1.3 system-ui,sans-serif;color:#305447;background:#e7efe4;border:1px solid #cbdcce;border-radius:30px;padding:10px 19px;min-height:44px;cursor:pointer}
+button:hover{background:#dbeadf}button[aria-pressed=true]{background:#fff0cb;border-color:#ebd39f;color:#654b28}a:focus-visible,button:focus-visible{outline:2px solid #446e5a;outline-offset:5px}
+#moment{font-size:.83rem;color:var(--muted);min-height:1.4em;margin:8px 0 0}
+.art{grid-area:art;margin:0;align-self:center;min-width:0}
+.art svg{display:block;width:min(100%,585px);height:auto;margin:auto;overflow:visible}
+.ornament{fill:#dae9cc;transition:fill .55s}.lit .ornament{fill:#e5a951}.lit .ornament.extra{fill:#fff1bd}.topstar{fill:#d6bc88;transition:fill .55s}.lit .topstar{fill:#d68e3a}
+.halo{opacity:0;transition:opacity .7s}.lit .halo{opacity:.83}
+.snow{animation:drift 12s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 50%}.snow.s2{animation-duration:16s;animation-delay:-7s}.snow.s3{animation-delay:-5s}
+@keyframes drift{to{transform:translate(9px,17px);opacity:.42}}
+@media(prefers-reduced-motion:reduce){.snow{animation:none}.ornament,.halo,.topstar{transition:none}}
+footer{border-top:1px solid var(--line);min-height:59px}
+@media(max-width:680px){.shell{width:calc(100% - 38px)}header{min-height:58px;padding:12px 0}main{grid-template-columns:1fr;grid-template-areas:"intro" "art" "action";text-align:center;gap:8px;padding:26px 0 21px}h1{font-size:clamp(2.65rem,11vw,4rem)}.wish{margin:.65em auto 0;font-size:.91rem}.art svg{width:min(94%,393px);max-height:42svh}.action{padding-bottom:8px}footer{min-height:51px}.edition{letter-spacing:.07em}}
 </style>
 </head>
 <body>
-<div class="page">
-<header><a class="brand" href="/" aria-label="极客寰宇官网"><b>✦</b> GEEK NEXUS</a><span class="edition">WINTER EDITION / 2026</span></header>
+<div class="shell">
+<header><a class="brand" href="/" aria-label="极客寰宇官网"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 1 12.7 7.3 19 10l-6.3 2.7L10 19l-2.7-6.3L1 10l6.3-2.7Z" fill="currentColor"/></svg>GEEK NEXUS</a><span class="edition">WINTER 2026</span></header>
 <main>
-<section aria-labelledby="title">
-<p class="eyebrow">极客寰宇 · 圣诞特别企划</p>
-<h1 id="title">Merry<br> Christmas</h1>
-<div class="year">2026</div>
-<p class="desc">给忙了一整年的你，留一片会发光的雪夜。</p>
-<div class="controls"><button type="button" id="light" aria-pressed="false">✦ 点亮圣诞树</button><button type="button" id="motion" aria-pressed="false">暂停动画</button></div>
-<p id="status" role="status">亮灯后，碰一下夜空还有星光。</p>
-<noscript><p>启用 JavaScript 即可点亮圣诞树。祝你圣诞快乐！</p></noscript>
-</section>
-<figure class="stage" aria-label="极光下的粒子圣诞树">
-<canvas aria-hidden="true"></canvas>
-<figcaption class="caption"><span>AURORA / THE TREE</span><span id="scene">STANDBY</span></figcaption>
+<div class="intro">
+<time datetime="2026-12-25">2026 / 12 / 25</time>
+<h1>圣诞快乐</h1>
+<p class="en" lang="en">Merry Christmas</p>
+<p class="wish">愿忙碌的日子，也有安静发光的一刻。</p>
+</div>
+<figure class="art" aria-label="雪地上层叠的松绿色纸雕圣诞树">
+<svg viewBox="0 0 520 500" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="wash" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e3eee1"/><stop offset="1" stop-color="#edf1e5"/></linearGradient>
+<linearGradient id="deep" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#89ad91"/><stop offset="1" stop-color="#3f735d"/></linearGradient>
+<linearGradient id="pale" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c9dfc0"/><stop offset="1" stop-color="#8fb393"/></linearGradient>
+<radialGradient id="lightwash"><stop stop-color="#f8da86" stop-opacity=".61"/><stop offset="1" stop-color="#fff0c9" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="265" cy="244" r="184" fill="url(#wash)"/>
+<circle cx="265" cy="244" r="201" fill="none" stroke="#dce8da" stroke-width="1" stroke-dasharray="2 8"/>
+<path fill="#eaf1e7" d="M33 423c63-12 99-41 165-32 49 7 78 23 136 8 56-15 101-7 155 20-78 16-358 19-456 4Z"/>
+<path d="M50 428c78 11 283 23 421-2M92 442c86 9 198 9 286 3" fill="none" stroke="#c9dbcb" stroke-width="1" stroke-linecap="round"/>
+<g fill="none" stroke="#789b87" stroke-linecap="round" stroke-width="1.6" opacity=".6">
+<path d="M106 306v12m-6-6h12M394 132v20m-10-10h20M429 287v12m-6-6h12M143 101v12m-6-6h12"/>
+</g>
+<g fill="#fff"><circle class="snow" cx="167" cy="173" r="3.2"/><circle class="snow s2" cx="360" cy="225" r="3.7"/><circle class="snow s3" cx="128" cy="246" r="2.4"/><circle class="snow s2" cx="395" cy="331" r="2.8"/><circle class="snow" cx="338" cy="109" r="2.6"/><circle class="snow s3" cx="212" cy="123" r="2.8"/><circle class="snow" cx="117" cy="357" r="2.7"/></g>
+<ellipse cx="267" cy="407" rx="116" ry="12" fill="#8ca794" opacity=".15"/>
+<path d="M255 350h23l3 48q-14 6-30 0Z" fill="#987f65"/>
+<path fill="#4b7b64" d="M269 169c17 49 65 142 129 201-41 16-86 16-118 4-35 20-105 17-146-2 65-56 115-151 135-203Z"/>
+<path fill="#e8f2df" d="M139 364c23 5 48 7 70 1 15-4 33-8 54-5 36 6 62 11 101 2 9-2 18-3 28-1l6 9c-41 16-86 16-118 4-35 20-105 17-146-2Z"/>
+<path fill="url(#deep)" d="M268 144c18 52 52 119 111 173-31 13-71 13-106 2-26 15-72 18-112 1 53-47 90-113 107-176Z"/>
+<path fill="#c5ddbc" d="M165 314c20 3 41 1 60-6 17-7 30-7 44-4 34 7 53 11 102 7l8 6c-31 13-71 13-106 2-26 15-72 18-112 1Z"/>
+<path fill="url(#deep)" d="M266 118c17 43 43 90 87 133-27 8-57 9-84 .4-29 13-66 12-90 1 43-41 69-88 87-134Z"/>
+<path fill="#e2efda" d="M183 249c19 0 43-5 61-9 14-4 28-.8 40 2 18 4 41 8 63 4l6 5c-27 8-57 9-84 .4-29 13-66 12-90 1Z"/>
+<path fill="url(#pale)" d="M266 104c14 28 35 64 62 94-25 8-43 5-63-1-17 9-44 10-62 3 27-30 49-65 63-96Z"/>
+<path fill="#edf4e4" d="M207 196c17 2 38-6 57-9 17 2 35 7 59 7l5 4c-25 8-43 5-63-1-17 9-44 10-62 3Z"/>
+<g class="halo" fill="url(#lightwash)"><circle cx="264" cy="87" r="47"/><circle cx="231" cy="226" r="19"/><circle cx="308" cy="277" r="27"/><circle cx="226" cy="316" r="23"/><circle cx="324" cy="340" r="22"/></g>
+<path class="topstar" d="M264 64c2 14 7 19 19 23-13 3-17 8-19 21-3-13-7-18-20-21 13-4 17-9 20-23Z"/>
+<g stroke="#eff2dc" stroke-opacity=".36" stroke-width="1.15" fill="none">
+<path d="M226 203q39 10 68 29M204 271q52-16 117 29M180 341q86-27 164 13"/>
+</g>
+<g><circle class="ornament extra" cx="249" cy="166" r="3.3"/><circle class="ornament" cx="231" cy="226" r="3.9"/><circle class="ornament" cx="284" cy="221" r="3.1"/><circle class="ornament extra" cx="261" cy="270" r="4.2"/><circle class="ornament" cx="308" cy="277" r="4.6"/><circle class="ornament" cx="226" cy="316" r="4"/><circle class="ornament extra" cx="273" cy="329" r="3.6"/><circle class="ornament" cx="324" cy="340" r="4.6"/><circle class="ornament extra" cx="197" cy="345" r="3.4"/></g>
+</svg>
 </figure>
+<div class="action"><button type="button" id="light" aria-pressed="false">点亮小树</button><p id="moment" role="status"></p></div>
 </main>
-<footer><span>上海 · 极客寰宇</span><span>把好奇心留到明年。</span></footer>
+<footer><span>极客寰宇 · 上海</span><span>把好奇心留到明年。</span></footer>
 </div>
 <script>
-(() => {
 'use strict';
-const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),stage=document.querySelector('.stage');
-const light=document.querySelector('#light'),motion=document.querySelector('#motion'),status=document.querySelector('#status'),scene=document.querySelector('#scene');
-if(!ctx){light.disabled=true;motion.disabled=true;status.textContent='当前浏览器无法显示粒子特效。圣诞快乐！';return;}
-const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-let paused=reduce.matches,lit=false,w=1,h=1,raf=0,t=0,started=0,prev=0,lastBurst=-9999,bursts=[];
-let seed=872016;
-const r=()=>((seed=1664525*seed+1013904223>>>0)/4294967296);
-const stars=Array.from({length:136},()=>[r(),r()*.88,r(),r()*6.28]);
-const flakes=Array.from({length:84},()=>[r(),r(),r(),r()]);
-const pine=Array.from({length:830},()=>({y:r(),a:r()*Math.PI*2,q:r(),b:r(),phase:r()*6.28}));
-const ornaments=Array.from({length:31},(_,i)=>({y:(i+.7)/33,a:i*2.399,q:.88+r()*.12,b:i%3}));
-const colors=['#f9d18a','#a9ffe0','#d5c0fc'];
-const TAU=Math.PI*2;
-function dot(x,y,d){ctx.beginPath();ctx.arc(x,y,d,0,TAU);ctx.fill()}
-function bg(){
- const horizon=ctx.createRadialGradient(w*.51,h*.75,1,w*.51,h*.75,Math.min(w,h)*.55);
- horizon.addColorStop(0,lit?'rgba(46,119,129,.58)':'rgba(34,71,104,.38)');horizon.addColorStop(1,'transparent');
- ctx.fillStyle=horizon;ctx.fillRect(0,0,w,h);
- ctx.globalCompositeOperation='screen';
- for(let j=0;j<7;j++){
-  const grad=ctx.createLinearGradient(0,0,w,h*.68);
-  grad.addColorStop(0,'rgba(110,103,232,0)');grad.addColorStop(.34,`rgba(65,123,241,${lit?.11:.06})`);grad.addColorStop(.62,`rgba(64,245,180,${lit?.16:.075})`);grad.addColorStop(.98,'rgba(104,80,212,0)');
-  ctx.beginPath();ctx.moveTo(-20,h*.31+j*11);
-  for(let i=0;i<=40;i++){const p=i/40;ctx.lineTo(p*(w+40)-20,h*(.24+.068*Math.sin(p*6+j*.13+t*.19)+.048*Math.cos(p*10-t*.34))+j*h*.015)}
-  for(let i=40;i>=0;i--){const p=i/40;ctx.lineTo(p*(w+40)-20,h*(.33+.059*Math.sin(p*6+j*.13+t*.19)+.043*Math.cos(p*10-t*.34))+j*h*.017)}
-  ctx.closePath();ctx.fillStyle=grad;ctx.fill();
- }ctx.globalCompositeOperation='source-over';
-}
-function pos(o,turn){const rr=Math.min(w*.35,h*.30)*Math.pow(o.y,.88)*o.q*(.92+.12*Math.sin(o.y*25));const a=o.a+turn;return [w*.5+Math.cos(a)*rr,h*(.16+o.y*.61)+Math.sin(a)*rr*.22,Math.sin(a)]}
-function draw(){
- ctx.clearRect(0,0,w,h);bg();
- for(const [x,y,d,p] of stars){ctx.fillStyle=`rgba(220,236,255,${.19+.45*d*(.7+.3*Math.sin(t*.9+p))})`;dot(x*w,y*h,.45+d*1.18)}
- const cx=w*.5, ground=h*.81, radius=Math.min(w,h)*.34;
- for(let k=3;k>0;k--){ctx.strokeStyle=`rgba(138,211,233,${(lit?.21:.10)/k})`;ctx.lineWidth=.8;ctx.beginPath();ctx.ellipse(cx,ground,radius*(.77+k*.13),h*(.023+k*.012),0,0,TAU);ctx.stroke()}
- const turn=t*.19;
- ctx.globalCompositeOperation='screen';
- for(const o of pine){const [x,y,z]=pos(o,turn),a=(lit?.53:.31)+z*.16+.13*Math.sin(o.phase+t*1.8);ctx.fillStyle=o.b<.17?`rgba(251,205,122,${a})`:`rgba(${o.b<.7?'106,247,204':'123,169,248'},${a})`;dot(x,y,(.55+o.b*1.28)*(1+z*.17))}
- for(let i=0;i<190;i++){const y=i/190,a=y*TAU*4.35+turn;const [x,yy,z]=pos({y,a,q:1.06},0);ctx.fillStyle=`rgba(255,219,159,${(lit?.65:.24)+z*.15})`;dot(x,yy,1.05+z*.45)}
- for(const o of ornaments){const [x,y,z]=pos(o,turn);if(z<.06)continue;ctx.globalAlpha=lit?.88:.31;ctx.fillStyle=colors[o.b];ctx.shadowColor=colors[o.b];ctx.shadowBlur=lit?13:5;dot(x,y,1.8+z*1.7);ctx.shadowBlur=0}
- ctx.globalAlpha=1;
- const sy=h*.155;
- const aura=ctx.createRadialGradient(cx,sy,1,cx,sy,lit?49:24);aura.addColorStop(0,lit?'#fff3bbba':'#ffefb550');aura.addColorStop(1,'transparent');ctx.fillStyle=aura;dot(cx,sy,lit?49:24);
- let size=lit?15:10;ctx.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4,k=i%2?size*.21:size,x=cx+Math.cos(a)*k,y=sy+Math.sin(a)*k;if(i)ctx.lineTo(x,y);else ctx.moveTo(x,y)}ctx.closePath();ctx.fillStyle=lit?'#fff5cc':'#d6ccab';ctx.fill();
- for(const [x,y,d,s] of flakes){const yy=((y+t*(.014+d*.035))%1)*h;const xx=(x+Math.sin(t*(.44+s)+y*12)*.022)*w;ctx.fillStyle=`rgba(235,246,255,${.17+d*.63})`;dot(xx,yy,.5+d*1.39)}
- for(const group of bursts)for(const p of group.ps){const age=t-group.at;if(age<0||age>.93)continue;const z=1-age/.93;ctx.globalAlpha=z*z;ctx.fillStyle=p.col;dot(group.x+p.vx*age,group.y+p.vy*age+age*age*26,p.d*z+.6)}
- ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
-}
-function loop(now){raf=0;if(!prev)prev=now;t+=Math.min(now-prev,45)/1000;prev=now;bursts=bursts.filter(b=>t-b.at<1);draw();if(!paused&&!document.hidden)raf=requestAnimationFrame(loop)}
-function update(){motion.textContent=paused?'播放动画':'暂停动画';motion.setAttribute('aria-pressed',String(paused));if(raf)cancelAnimationFrame(raf);raf=0;prev=0;if(paused||document.hidden)draw();else raf=requestAnimationFrame(loop)}
-function resize(){const b=canvas.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);w=b.width;h=b.height;canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);ctx.setTransform(d,0,0,d,0,0);draw()}
-function fire(x,y){if(paused||performance.now()-lastBurst<75)return;lastBurst=performance.now();bursts.push({x,y,at:t,ps:Array.from({length:34},(_,i)=>{const a=r()*TAU,sp=23+r()*145;return {vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,d:.5+r()*2.1,col:colors[i%3]}})});if(bursts.length>8)bursts.shift()}
-light.addEventListener('click',()=>{lit=!lit;light.setAttribute('aria-pressed',String(lit));light.textContent=lit?'✧ 恢复夜色':'✦ 点亮圣诞树';scene.textContent=lit?'TREE ONLINE':'STANDBY';status.textContent=lit?'圣诞快乐！'+(paused?' 动画已暂停。':' 点击或轻触夜空，放一束星光。'):'亮灯后，碰一下夜空还有星光。';if(lit)fire(w*.5,h*.155);draw()});
-motion.addEventListener('click',()=>{paused=!paused;bursts=[];if(lit)status.textContent=paused?'圣诞快乐！动画已暂停。':'圣诞快乐！点击或轻触夜空，放一束星光。';update()});
-stage.addEventListener('pointerdown',e=>{if(lit){const b=stage.getBoundingClientRect();fire(e.clientX-b.left,e.clientY-b.top)}});
-if('ResizeObserver' in window)new ResizeObserver(resize).observe(stage);else addEventListener('resize',resize);
-document.addEventListener('visibilitychange',update);reduce.addEventListener?.('change',e=>{paused=e.matches;bursts=[];update()});resize();update();
-})();
+const button=document.querySelector('#light'),card=document.querySelector('.art'),moment=document.querySelector('#moment');
+button.addEventListener('click',()=>{
+  const on=card.classList.toggle('lit');
+  button.setAttribute('aria-pressed',String(on));
+  button.textContent=on?'熄灯':'点亮小树';
+  moment.textContent=on?'给你一盏暖灯。圣诞快乐！':'';
+});
 </script>
-</body></html>
+</body>
+</html>
