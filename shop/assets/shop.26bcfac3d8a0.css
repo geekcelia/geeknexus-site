@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #181d23;
+  background: #f7f8f4;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid #457622; outline-offset: 2px; }
+.wrap { width: min(1500px, calc(100% - 48px)); margin-inline: auto; }
+header { border-bottom: 1px solid #d4d8d2; }
+.bar { min-height: 54px; display: flex; align-items: center; gap: 14px; }
+.brand { font-size: 22px; font-weight: 800; letter-spacing: -.06em; }
+h1 { margin: 0; padding-left: 14px; border-left: 1px solid #bcc3ba; font-size: 16px; }
+.store { margin-left: auto; padding-block: 12px; font-size: 14px; }
+main { padding-block: 16px; }
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 18px 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.item { display: grid; align-content: start; gap: 5px; height: 100%; }
+.frame { display: block; aspect-ratio: 1.25; overflow: hidden; border-radius: 6px; background: white; border: 1px solid #d7dcd6; }
+.frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.agentbox { background: #efedef; }
+.name { font-size: 16px; line-height: 1.36; font-weight: 690; overflow-wrap: anywhere; }
+.info { font-size: 13px; line-height: 1.4; color: #536052; }
+.item:hover .name, .store:hover { text-decoration: underline; text-underline-offset: 3px; }
+footer { padding: 12px 0; border-top: 1px solid #d4d8d2; color: #536052; font-size: 12px; }
+@media (min-width: 701px) and (max-width: 1099px) {
+  .catalog { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .frame { aspect-ratio: 1.7; }
+}
+@media (max-width: 700px) {
+  .wrap { width: calc(100% - 24px); }
+  .bar { gap: 9px; min-height: 46px; }
+  .brand { font-size: 18px; }
+  h1 { padding-left: 9px; font-size: 14px; }
+  .store { font-size: 12px; }
+  main { padding-block: 8px; }
+  .catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; }
+  .item { grid-template-columns: 44px minmax(0, 1fr); align-content: center; align-items: center; gap: 3px 7px; min-height: 76px; padding-block: 7px; border-bottom: 1px solid #dce0d9; }
+  .frame { grid-row: span 2; aspect-ratio: 1; }
+  .name { align-self: end; font-size: 14px; }
+  .info { align-self: start; font-size: 12px; }
+  footer { border: 0; }
+}
