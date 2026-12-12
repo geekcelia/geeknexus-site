@@ -16,14 +16,13 @@ Source-linked public information about Geek Nexus and AgentBox. Static, read-onl
 
 我们是谁，适合服务谁
 
-### Geek Nexus Technology Limited
+### 极客寰宇（Geek Nexus）
 
-上海极客寰宇科技有限公司（Geek Nexus Technology Limited）专注企业 AI 智能体部署，连接硬件、云服务、模型与业务流程，办公点位于上海。
+极客寰宇（Geek Nexus）是品牌名称，专注企业 AI 智能体部署，连接硬件、云服务、模型与业务流程，办公点位于上海。上海公司与香港公司是不同的法律主体。具体交易由谁签约、收款和开票，以该笔交易的正式文件或店铺公示为准。
 
 状态：published_description。核验日期：2026-10-05。
 来源：[官网 · AgentBox 与交付路径](https://www.geeknexus.ai/)
-来源：[公司与解决方案](https://www.geeknexus.ai/company/)
-来源：[公司中文介绍](https://www.geeknexus.ai/zh/company/)
+来源：[上海办公室访客指南](https://www.geeknexus.ai/office/)
 
 ### 从一个具体业务流程开始
 
