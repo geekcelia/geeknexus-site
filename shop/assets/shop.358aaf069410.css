@@ -1,0 +1,28 @@
+:root{color-scheme:light;--ink:#181d23;--muted:#59636d;--line:#d7dcd9;--paper:#f7f8f4;--accent:#c5f268;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body{margin:0} a{color:inherit;text-decoration:none} a:focus-visible{outline:3px solid #296600;outline-offset:4px}
+.wrap{width:min(1220px,calc(100% - 64px));margin:auto}
+header{border-bottom:1px solid var(--line)}
+.bar{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:820;letter-spacing:-.055em;font-size:23px}
+.store{font-size:14px;font-weight:600;padding:10px 0 10px 12px}
+.intro{padding:clamp(34px,6vw,82px) 0 26px}
+h1{font-size:clamp(40px,7vw,90px);margin:0;letter-spacing:-.065em;line-height:1.15;font-weight:760}
+.intro p{margin:16px 0 0;color:var(--muted);line-height:1.65}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 26px;border-bottom:1px solid var(--line)}
+nav a{border:1px solid var(--line);border-radius:24px;padding:8px 17px;font-size:14px;background:#fff}
+nav a:hover{background:var(--accent);border-color:var(--ink)}
+section{padding:28px 0 14px;scroll-margin-top:12px}
+h2{margin:0 0 18px;font-size:24px;letter-spacing:-.04em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:24px 18px}
+.item{display:flex;flex-direction:column;align-items:stretch;min-width:0}
+.frame{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:12px}
+.frame img{width:100%;height:100%;object-fit:contain}
+h3{margin:12px 0 5px;font-size:17px;line-height:1.5;letter-spacing:-.02em}
+.item:hover h3{text-decoration:underline;text-underline-offset:3px}
+.detail{font-size:13px;color:var(--muted)}
+footer{margin-top:40px;padding:24px 0 36px;border-top:1px solid var(--line);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:620px){.wrap{width:calc(100% - 32px)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 11px}h3{font-size:15px}.bar{min-height:56px}.brand{font-size:21px}nav a{padding:7px 12px}.intro p{font-size:14px}}
+@media(min-width:760px){#hardware .grid{grid-template-columns:repeat(2,minmax(0,1fr))}#hardware .frame{aspect-ratio:2.5}#hardware h3{font-size:20px}}
+
+.frame.agentbox{display:block;background:#efedef}.agentbox img{display:block;inline-size:100%;block-size:100%;object-fit:contain;object-position:center}

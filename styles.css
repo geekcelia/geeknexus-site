@@ -291,3 +291,5 @@ h1 em { display: block; color: transparent; background: linear-gradient(95deg, v
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; }
 }
+
+@media(max-width:680px){body:has(.nav-links a[href="/shop"]) .nav{flex-wrap:wrap}body:has(.nav-links a[href="/shop"]) .nav-links{flex-wrap:wrap}}
