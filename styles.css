@@ -178,6 +178,15 @@ h1 em { display: block; color: transparent; background: linear-gradient(95deg, v
 .cta { max-width:1388px; min-height:370px; display:flex; align-items:end; justify-content:space-between; gap:50px; margin:0 auto clamp(50px,6vw,90px); padding:clamp(38px,6vw,78px); border-radius:32px; color:#fff; background:linear-gradient(135deg,#1a73e8,#4285f4); box-shadow:0 24px 60px rgba(26,115,232,.2); }.cta .section-index { margin-bottom:25px; color:#d9e9ff; }.cta h2 { max-width:800px; margin-bottom:0; font-size:clamp(43px,6vw,86px); line-height:.94; letter-spacing:-.05em; }.cta-action { flex:0 0 auto; display:grid; justify-items:start; gap:10px; }.cta-action small { color:#d9e9ff; font-size:10px; letter-spacing:.03em; }.cta-link { min-height:58px; display:inline-flex; align-items:center; gap:30px; padding:0 22px; border-bottom:1px solid rgba(255,255,255,.8); color:#fff; font-size:14px; font-weight:750; transition:border-color .2s ease; }.cta-link:hover { border-color:#fff; }
 
 .footer { min-height:140px; display:flex; align-items:center; justify-content:space-between; gap:30px; padding:28px clamp(20px,5vw,76px); border-top:1px solid var(--line); color:var(--subtle); background:var(--surface); }.footer-brand { display:flex; align-items:center; gap:14px; }.footer img { width:46px; height:46px; }.footer span { display:grid; gap:4px; }.footer strong { color:var(--text); font-size:13px; }.footer small,.footer p { margin:0; font-size:10px; letter-spacing:.04em; }.footer-links { display:flex; align-items:center; gap:22px; color:var(--muted); font-size:11px; font-weight:700; }.footer-links a:hover { color:var(--blue); }
+.home-footer, .home-footer .footer-links { flex-wrap:wrap; row-gap:16px; }
+.home-footer p { display:flex; align-items:center; justify-content:center; gap:6px 20px; width:100%; font-size:12px; letter-spacing:normal; }
+.home-footer .icp-link { color:var(--muted); white-space:nowrap; }
+@media (min-width:701px) { .home-footer .footer-links { padding-right:88px; } }
+@media (max-width:760px) {
+  .footer.home-footer { padding-bottom:calc(84px + env(safe-area-inset-bottom, 0px)); }
+  .home-footer p { flex-direction:column; align-items:flex-start; }
+}
+.footer .icp-link:hover, .footer .icp-link:focus-visible { color:var(--blue); text-decoration:underline; }
 
 /* ——— Motion & reveal system ——— */
 @media (prefers-reduced-motion: no-preference) {
