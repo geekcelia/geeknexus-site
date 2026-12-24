@@ -230,3 +230,80 @@ Source-linked public information about Geek Nexus and AgentBox. Static, read-onl
 
 状态：published_description。核验日期：2026-10-05。
 来源：[上海办公室访客指南](https://www.geeknexus.ai/office/)
+
+
+## 近期模型雷达与企业选型
+
+模型雷达核验日期：2026-12-24（独立于上述公司资料核验日期）。厂商公开发布信息选摘，非 Geek Nexus 已采购、实测、授权代理或可交付清单；不构成模型排名或实时库存、报价。模型访问以厂商及项目确认结果为准。
+
+### OpenAI · GPT‑6.3 Astra
+
+发布/更新日期：2026-12-11。增强代码迁移、调试与测试；新增原生音视频理解，并在 Codex 和 Responses API 提供持续执行模式。
+
+建议测试：用真实代码库的一项可回滚任务，验证测试通过率、人工修改量与任务总成本。
+
+来源：[OpenAI 发布公告](https://openai.com/index/introducing-gpt-6-3-astra/)
+
+### Anthropic · Claude Opus 5.6 / Sonnet 5.6
+
+发布/更新日期：2026-12-21。Opus 面向更复杂的技术和分析工作；Sonnet 改进高频编程、工具调用与日常办公质量。
+
+建议测试：同一份多文件需求与验收标准，比较高难任务和日常任务的模型分工。
+
+来源：[Anthropic 发布公告](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+### Google · Gemini 4 Neon / Helium
+
+发布/更新日期：2026-12-18。Neon（11 月发布）面向跨文档、音视频和复杂工程；Helium（12 月发布）侧重高频流程与并行子任务。
+
+建议测试：比较长文档提取、结构化输出、工具等待和每个工作流的成本。
+
+来源：[Neon 发布公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+来源：[Helium 发布公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+### DeepSeek · DeepSeek V4.1 Flash 1214
+
+发布/更新日期：2026-12-14。更新侧重长链路复杂任务与电脑操作；官网文档指出 deepseek-flash 可调用更新版本。
+
+建议测试：验证工具失败后恢复能力、权限边界、响应时间与中文业务质量。
+
+来源：[DeepSeek 更新日志](https://api-docs.deepseek.com/updates/)
+
+### 通义千问 · Qwen4-Max / Qwen4-35B-A3B
+
+发布/更新日期：2026-12-04。11 月 Qwen4-Max 发布；12 月 Qwen4-35B-A3B 提供多模态模型权重，适合作为私有部署评估候选。
+
+建议测试：核对许可、总权重大小、量化、显存与上下文开销；不将活跃参数等同于内存需求。
+
+来源：[Qwen4-Max 官方公告](https://qwen.ai/blog?id=qwen4-max)
+来源：[Qwen 官方模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+
+### 火山方舟 · 豆包 / Kimi · Seed 2.2 Turbo / Kimi K3.2 Flash
+
+发布/更新日期：2026-12-23。火山方舟 Agent Plan 企业版公告列出这两款新增模型：Seed 侧重计划、工具和长文档；Kimi Flash 侧重快速问答和摘要。
+
+建议测试：确认实际套餐、接口、地域、限额和计费后，以同一任务集对比。
+
+来源：[火山方舟企业版上线公告](https://docs.volcengine.com/docs/ark/agent-plan-enterprise-model-release?lang=zh)
+
+### 火山方舟 · GenMedia · Seedream 5.5 / Seedance 2.5 Flash
+
+发布/更新日期：2026-11-18。方舟企业版公告列出图像编辑、透明图层输出，以及视频生成和编辑模型；实际能力因模型与产品入口而异。
+
+建议测试：用自有素材测试一致性、编辑可控性、生成失败率、授权边界及单件成品成本。
+
+来源：[火山方舟企业版上线公告](https://docs.volcengine.com/docs/ark/agent-plan-enterprise-model-release?lang=zh)
+
+### 采购与部署方向
+
+- **企业软件与工作流**：Coding Agent、知识库、办公工具、客服与流程自动化。优先验证任务完成率、人工复核和异常恢复，而不是只比较榜单。
+- **AI / 云采购**：评估模型 API 与企业席位两种成本结构；核对服务区域、数据处理/留存、合同主体、限额、用量账单及退出机制。
+- **AgentBox 私有 / 混合部署**：在业务数据边界允许的前提下比较开放权重、本地推理与云端模型组合。先测真实负载、内存、延时、运维与许可，再确认配置。
+
+- 任务成功率：按同一份需求与验收标准比较
+- 质量与复核：事实准确、结构化输出、人工返工
+- 总任务成本：输入、输出、缓存、工具、重试、基础设施
+- 端到端耗时：规划、工具等待和执行，而不只是首 Token
+- 数据与访问：区域、留存、权限、审批、审计与降级方案
+
+每次成功交付成本 = 全部实际相关费用 ÷ 成功交付次数。采用同口径，避免重复计费。模型、套餐、服务区域、许可、价格和可交付配置以厂商与项目确认为准。只读入口不自动提交资料、报价或付款。
