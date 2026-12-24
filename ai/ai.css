@@ -93,3 +93,32 @@
 @media(max-width:700px) { .ai-hero { grid-template-columns:1fr; padding-top:40px; gap:32px; }.ai-page h1 { font-size:46px; }.ai-intro { font-size:15px; }.document-panel { padding:24px; }.document-icon { margin:24px 0 20px; }.connect-grid,.facts-grid { grid-template-columns:1fr; }.connect-grid { gap:28px; }.rules-section ul { grid-template-columns:1fr; }.connect-section,.facts-section,.faq-section,.rules-section { padding:40px 0; }.ai-contact { align-items:flex-start; flex-direction:column; padding:26px; margin-bottom:40px; }.ai-nav { flex-wrap:wrap; padding:12px 20px; }.ai-nav .brand-mark-wrap { width:40px; height:40px; }.ai-nav .brand-mark { width:33px; height:33px; }.ai-nav .brand-copy small { display:none; }.ai-nav nav { width:100%; justify-content:space-between; gap:12px; font-size:12px; }.ai-nav nav a { padding:10px 0; }.fact-card { padding:24px; }.ai-footer { gap:20px; }.ai-footer nav { gap:14px; } }
 @media(max-width:360px) { .ai-page h1 { font-size:40px; }.ai-actions { flex-direction:column; }.prompt-card { padding:17px; }.prompt-heading label { font-size:12px; } }
 @media(prefers-reduced-motion:reduce) { .ai-page { scroll-behavior:auto; }.ai-page .button { transition:none; } }
+
+/* December model radar: isolated to AI page, mobile-first sizing. */
+.model-section{padding:56px 0;border-top:1px solid var(--line);scroll-margin-top:24px}
+.model-thesis{padding:26px 30px;border:1px solid #d8e5ed;background:linear-gradient(115deg,#f4f8ff,#f4fbf7);border-radius:20px;margin-bottom:20px}
+.model-thesis h3{font-size:clamp(19px,2.4vw,28px);margin:12px 0;color:#213c58;line-height:1.45}
+.model-thesis p:last-child{max-width:86ch;color:var(--muted);font-size:13px;margin:0}
+.model-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.model-card{display:flex;flex-direction:column;min-width:0;padding:23px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.model-kicker{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:11px;font-weight:650}
+.model-kicker time{font-variant-numeric:tabular-nums;color:#376c5b}
+.model-card h3{font-size:20px;margin:12px 0 8px;overflow-wrap:anywhere}
+.model-tag{align-self:flex-start;font-size:11px;background:#eef5fa;color:#315878;padding:5px 9px;border-radius:20px;line-height:1.4}
+.model-card p{font-size:13px;color:#46545e;margin:14px 0}
+.model-test{padding-top:14px;border-top:1px solid var(--line);margin-top:auto}
+.model-test strong{font-size:11px;color:#246750}
+.model-test p{margin:5px 0 12px;font-size:12px;line-height:1.7}
+.model-sources{display:flex;gap:10px;flex-wrap:wrap;font-size:11px}
+.model-sources a{text-decoration:underline;text-underline-offset:3px;color:#195a8d}
+.model-buy{padding-top:48px}
+.model-tracks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:20px}
+.model-tracks article{background:#f7f9fc;border:1px solid #dfe7ef;border-radius:14px;padding:20px}
+.model-tracks h3{margin:8px 0;font-size:17px}
+.model-tracks p,.model-check p{font-size:13px;color:#46545e;margin:8px 0}
+.model-check{border:1px solid #d8e5ed;border-radius:20px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:30px;background:#f5faf7}
+.model-check ul{margin:12px 0 0;padding-left:20px;font-size:13px;color:#46545e;line-height:1.9}
+.model-check .button{margin:12px 0;white-space:normal}
+.model-check small{display:block;color:var(--muted);font-size:11px;overflow-wrap:anywhere}
+@media(max-width:1050px){.model-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.model-section{padding:40px 0}.model-thesis,.model-check{padding:20px}.model-grid,.model-tracks,.model-check{grid-template-columns:1fr}.model-card{padding:20px}.model-buy{padding-top:32px}.ai-nav nav{flex-wrap:wrap;justify-content:flex-start;gap:8px 16px}}
