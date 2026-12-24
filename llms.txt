@@ -2,12 +2,12 @@
 
 > Public information about Geek Nexus and AgentBox: enterprise AI deployment across edge and hybrid-cloud environments.
 
-Content reviewed: 2026-10-05. Static documents, not live availability or telemetry. No active MCP endpoint or write-action API is provided by this entry.
+Company facts reviewed: 2026-10-05. Third-party model landscape reviewed: 2026-12-24. Static documents, not live availability or telemetry. No active MCP endpoint or write-action API is provided by this entry.
 
 ## Public company information
 
 - [AI access guide](https://www.geeknexus.ai/ai/public-info.md): Chinese facts, scope limits, sources, FAQ, and contact information; includes an English summary.
-- [Structured facts](https://www.geeknexus.ai/ai/public-info.json): The canonical data source for the AI guide and page, including fact status and official source URLs.
+- [Structured facts](https://www.geeknexus.ai/ai/public-info.json): The canonical data source for the AI guide and page, including fact status, official source URLs, and a separately dated third-party release snapshot (`model_landscape`).
 - [AI access page](https://www.geeknexus.ai/ai/): Human-readable entry and instructions.
 
 ## Official source pages
