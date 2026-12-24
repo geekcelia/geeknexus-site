@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light">
-  <title>AI 接入 · 公开资料与使用说明 | Geek Nexus</title>
-  <meta name="description" content="让 AI 助手准确了解 Geek Nexus 与 AgentBox。查看来源可追溯的公开资料、JSON、Markdown 和使用边界。当前为静态只读入口，无实时 MCP 服务。">
+  <title>AI 接入 · 模型雷达与企业选型 | Geek Nexus</title>
+  <meta name="description" content="让 AI 助手准确了解 Geek Nexus 与 AgentBox。查看近期模型进展、企业选型与来源可追溯的 JSON、Markdown。静态只读入口，无实时 MCP 服务。">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="Geek Nexus · AI 接入">
   <meta property="og:description" content="企业资料，清晰可读。公开事实，来源可查。">
@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" href="/assets/geek-nexus-logo-mark.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon-white-v2.png">
   <link rel="stylesheet" href="/styles.css?v=scenes-1">
-  <link rel="stylesheet" href="/ai/ai.css?v=1">
+  <link rel="stylesheet" href="/ai/ai.css?v=20261224">
   <script src="/ai/ai.js?v=1" defer></script>
   <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -28,7 +28,7 @@
   "url": "https://www.geeknexus.ai/ai/",
   "name": "Geek Nexus · AI 接入",
   "inLanguage": "zh-CN",
-  "dateModified": "2026-10-05",
+  "dateModified": "2026-12-24",
   "description": "Geek Nexus 与 AgentBox 的来源可追溯公开资料、静态机器可读文档与使用说明。",
   "publisher": {
     "@type": "Organization",
@@ -44,16 +44,16 @@
   <a class="skip-link" href="#main">跳转到正文</a>
   <header class="nav ai-nav">
     <a class="brand" href="/" aria-label="Geek Nexus 首页"><span class="brand-mark-wrap"><img class="brand-mark" src="/assets/geek-nexus-logo-mark.png" alt=""></span><span class="brand-copy"><strong>Geek Nexus</strong><small>极客寰宇</small></span></a>
-    <nav aria-label="主导航"><a href="/zh/">官网</a><a href="#facts">公开资料</a><a href="#connect">使用说明</a><a class="current" href="/ai/" aria-current="page">AI 接入</a></nav>
+    <nav aria-label="主导航"><a href="/zh/">官网</a><a href="#models">模型雷达</a><a href="#facts">公开资料</a><a href="#connect">使用说明</a><a class="current" href="/ai/" aria-current="page">AI 接入</a></nav>
   </header>
   <main id="main">
     <section class="ai-hero" aria-labelledby="page-title">
       <div class="ai-hero-copy">
         <p class="eyebrow"><span></span>FOR PEOPLE &amp; AI AGENTS</p>
         <h1 id="page-title">让 AI 准确了解<br><em>Geek Nexus。</em></h1>
-        <p class="ai-intro">把公司、AgentBox 与合作方式整理成可读取、可引用的公开资料。让第一次了解更清楚，让下一次沟通更具体。</p>
-        <div class="ai-actions"><a class="button primary" href="#connect">交给你的 AI 助手 <span aria-hidden="true">↗</span></a><a class="button secondary" href="/ai/public-info.md">阅读公开资料</a></div>
-        <p class="review-date">内容核验 2026-10-05 <span>·</span> 不代表实时状态</p>
+        <p class="ai-intro">从最新的 AI 模型，到企业工作流、AgentBox 与 AI/云采购。把公开来源与选型方法整理成可读、可引用的资料，帮助人和 AI 一起做更好的技术决策。</p>
+        <div class="ai-actions"><a class="button primary" href="#connect">交给你的 AI 助手 <span aria-hidden="true">↗</span></a><a class="button secondary" href="#models">查看模型雷达</a></div>
+        <p class="review-date">模型雷达更新 2026-12-24 <span>·</span> 公司资料原核验 2026-10-05</p>
       </div>
       <aside class="document-panel" aria-label="当前接入能力">
         <div class="panel-top"><span>GEEK NEXUS / PUBLIC INFORMATION</span><span class="readonly-tag">静态 · 只读</span></div>
@@ -64,10 +64,24 @@
         <div class="availability-note"><strong>MCP 服务尚未开放</strong><span>当前入口不提供自动预约、报价或付款工具。</span></div>
       </aside>
     </section>
+    <section class="model-section" id="models" aria-labelledby="models-title">
+<div class="section-heading"><div><p class="section-index">MODEL RADAR / 2026.12</p><h2 id="models-title">从模型能力，走向实际交付。</h2></div><p>近期官方发布选摘 · 核验 2026-12-24。以工作流为中心，而不是以厂商为中心。</p></div>
+<div class="model-thesis"><p class="section-index">GEEK NEXUS / SELECTION LENS</p><h3>一个会规划的模型 + 一个高效执行的模型 + 可审计的工具链。</h3><p>这是值得验证的架构方向，而非固定组合。复杂任务、批量执行、私有数据和媒体创作各有不同约束，先确认具体工作与边界，再谈模型、云资源和成本。</p></div>
+<div class="model-grid"><article class="model-card"><div class="model-kicker"><span>OpenAI</span><time datetime="2026-12-11">12/11</time></div><h3>GPT‑6.3 Astra</h3><span class="model-tag">复杂工程 / 长程任务</span><p>增强代码迁移、调试与测试；新增原生音视频理解，并在 Codex 和 Responses API 提供持续执行模式。</p><div class="model-test"><strong>建议测试</strong><p>用真实代码库的一项可回滚任务，验证测试通过率、人工修改量与任务总成本。</p></div><div class="model-sources"><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI 发布公告 ↗</a></div></article>
+<article class="model-card"><div class="model-kicker"><span>Anthropic</span><time datetime="2026-12-21">12/21</time></div><h3>Claude Opus 5.6 / Sonnet 5.6</h3><span class="model-tag">编程 / 知识工作</span><p>Opus 面向更复杂的技术和分析工作；Sonnet 改进高频编程、工具调用与日常办公质量。</p><div class="model-test"><strong>建议测试</strong><p>同一份多文件需求与验收标准，比较高难任务和日常任务的模型分工。</p></div><div class="model-sources"><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic 发布公告 ↗</a></div></article>
+<article class="model-card"><div class="model-kicker"><span>Google</span><time datetime="2026-12-18">12/18</time></div><h3>Gemini 4 Neon / Helium</h3><span class="model-tag">多模态 / 高频 Agent</span><p>Neon（11 月发布）面向跨文档、音视频和复杂工程；Helium（12 月发布）侧重高频流程与并行子任务。</p><div class="model-test"><strong>建议测试</strong><p>比较长文档提取、结构化输出、工具等待和每个工作流的成本。</p></div><div class="model-sources"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Neon 发布公告 ↗</a><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Helium 发布公告 ↗</a></div></article>
+<article class="model-card"><div class="model-kicker"><span>DeepSeek</span><time datetime="2026-12-14">12/14</time></div><h3>DeepSeek V4.1 Flash 1214</h3><span class="model-tag">长程 Agent / 工具协同</span><p>更新侧重长链路复杂任务与电脑操作；官网文档指出 deepseek-flash 可调用更新版本。</p><div class="model-test"><strong>建议测试</strong><p>验证工具失败后恢复能力、权限边界、响应时间与中文业务质量。</p></div><div class="model-sources"><a href="https://api-docs.deepseek.com/updates/">DeepSeek 更新日志 ↗</a></div></article>
+<article class="model-card"><div class="model-kicker"><span>通义千问</span><time datetime="2026-12-04">12/04</time></div><h3>Qwen4-Max / Qwen4-35B-A3B</h3><span class="model-tag">多模态 / 开放权重部署</span><p>11 月 Qwen4-Max 发布；12 月 Qwen4-35B-A3B 提供多模态模型权重，适合作为私有部署评估候选。</p><div class="model-test"><strong>建议测试</strong><p>核对许可、总权重大小、量化、显存与上下文开销；不将活跃参数等同于内存需求。</p></div><div class="model-sources"><a href="https://qwen.ai/blog?id=qwen4-max">Qwen4-Max 官方公告 ↗</a><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen 官方模型卡 ↗</a></div></article>
+<article class="model-card"><div class="model-kicker"><span>火山方舟 · 豆包 / Kimi</span><time datetime="2026-12-23">12/23</time></div><h3>Seed 2.2 Turbo / Kimi K3.2 Flash</h3><span class="model-tag">企业办公 / 高频工作流</span><p>火山方舟 Agent Plan 企业版公告列出这两款新增模型：Seed 侧重计划、工具和长文档；Kimi Flash 侧重快速问答和摘要。</p><div class="model-test"><strong>建议测试</strong><p>确认实际套餐、接口、地域、限额和计费后，以同一任务集对比。</p></div><div class="model-sources"><a href="https://docs.volcengine.com/docs/ark/agent-plan-enterprise-model-release?lang=zh">火山方舟企业版上线公告 ↗</a></div></article>
+<article class="model-card"><div class="model-kicker"><span>火山方舟 · GenMedia</span><time datetime="2026-11-18">11/18</time></div><h3>Seedream 5.5 / Seedance 2.5 Flash</h3><span class="model-tag">图像 / 视频创意</span><p>方舟企业版公告列出图像编辑、透明图层输出，以及视频生成和编辑模型；实际能力因模型与产品入口而异。</p><div class="model-test"><strong>建议测试</strong><p>用自有素材测试一致性、编辑可控性、生成失败率、授权边界及单件成品成本。</p></div><div class="model-sources"><a href="https://docs.volcengine.com/docs/ark/agent-plan-enterprise-model-release?lang=zh">火山方舟企业版上线公告 ↗</a></div></article></div>
+<p class="protocol-note">厂商公开发布信息选摘，非 Geek Nexus 已采购、实测、授权代理或可交付清单；不构成模型排名或实时库存、报价。模型访问以厂商及项目确认结果为准。 发布日期对应所述模型或平台公告；跨厂商基准不可直接等同于真实客户场景。未获授权的个人或企业账户与订阅不属于采购承诺。</p>
+<div class="model-buy"><div class="section-heading"><div><p class="section-index">BUYER'S PLAYBOOK</p><h2>把选型变成采购决策。</h2></div><p>先说清目标、成本和部署条件，再评估供应商与商业方案。</p></div>
+<div class="model-tracks"><article><span class="card-index">01</span><h3>企业软件与工作流</h3><p>Coding Agent、知识库、办公工具、客服与流程自动化。优先验证任务完成率、人工复核和异常恢复，而不是只比较榜单。</p></article><article><span class="card-index">02</span><h3>AI / 云采购</h3><p>评估模型 API 与企业席位两种成本结构；核对服务区域、数据处理/留存、合同主体、限额、用量账单及退出机制。</p></article><article><span class="card-index">03</span><h3>AgentBox 私有 / 混合部署</h3><p>在业务数据边界允许的前提下比较开放权重、本地推理与云端模型组合。先测真实负载、内存、延时、运维与许可，再确认配置。</p></article></div>
+<div class="model-check"><div><h3>统一验证清单</h3><ul><li>任务成功率：按同一份需求与验收标准比较</li><li>质量与复核：事实准确、结构化输出、人工返工</li><li>总任务成本：输入、输出、缓存、工具、重试、基础设施</li><li>端到端耗时：规划、工具等待和执行，而不只是首 Token</li><li>数据与访问：区域、留存、权限、审批、审计与降级方案</li></ul></div><div><h3>不是只看 Token 单价</h3><p>每次成功交付成本 =（输入 + 输出 + 缓存 + 工具 + 重试 + 基础设施与人工复核等实际费用）÷ 成功交付次数。一致口径下比较，避免重复计费。</p><p>需要选型或采购咨询？先准备业务场景、月用量范围、部署地区和数据限制；勿发送密钥、客户身份或内部资料。</p><a class="button primary" href="mailto:hello@geeknexus.ai?subject=AI%20%2F%20%E4%BA%91%E9%87%87%E8%B4%AD%E9%80%89%E5%9E%8B%E5%92%A8%E8%AF%A2&amp;body=%E4%B8%9A%E5%8A%A1%E5%9C%BA%E6%99%AF%EF%BC%9A%0A%E5%B7%B2%E7%94%A8%E5%B7%A5%E5%85%B7%2F%E6%A8%A1%E5%9E%8B%EF%BC%9A%0A%E6%9C%88%E7%94%A8%E9%87%8F%E8%8C%83%E5%9B%B4%EF%BC%9A%0A%E9%83%A8%E7%BD%B2%E5%9C%B0%E5%8C%BA%E5%8F%8A%E6%95%B0%E6%8D%AE%E8%BE%B9%E7%95%8C%EF%BC%9A%0A%E6%9C%9F%E6%9C%9B%E6%88%90%E6%9E%9C%EF%BC%9A">发起选型咨询 ↗</a><small>打开邮件草稿，不会自动发送。<br>hello@geeknexus.ai</small></div></div></div></section>
     <section class="connect-section" id="connect" aria-labelledby="connect-title">
       <div class="section-heading"><div><p class="section-index">01 / GET STARTED</p><h2 id="connect-title">把这个入口交给你的助手。</h2></div><p>适用于支持网页读取的 AI 助手。客户端是否能访问外部链接，以实际能力为准。</p></div>
       <div class="connect-grid">
-        <div class="prompt-card"><div class="prompt-heading"><label for="agent-prompt">复制后粘贴到 AI 对话</label><button type="button" id="copy-prompt" hidden>复制说明</button></div><textarea id="agent-prompt" rows="7" readonly spellcheck="false">请读取 https://www.geeknexus.ai/ai/public-info.md，帮我了解 Geek Nexus 与 AgentBox，判断它与我描述的企业工作流是否值得进一步沟通。请区分公开事实、需要按项目确认的事项与未知信息，附来源和核验日期。不要将示意状态当作实时数据，不要自动发送任何资料或替我预约、报价、签约。我的工作流是：</textarea><p class="copy-status" id="copy-status" role="status" aria-live="polite">也可以选中文本，手动复制。</p></div>
+        <div class="prompt-card"><div class="prompt-heading"><label for="agent-prompt">复制后粘贴到 AI 对话</label><button type="button" id="copy-prompt" hidden>复制说明</button></div><textarea id="agent-prompt" rows="7" readonly spellcheck="false">请读取 https://www.geeknexus.ai/ai/public-info.md，帮我了解 Geek Nexus 与 AgentBox，判断它与我描述的企业工作流是否值得进一步沟通。请参考其中的近期模型雷达，区分厂商发布、Geek Nexus 公开事实、项目待确认事项与未知信息，给出候选模型和同口径测试方案，附来源和核验日期。不要将示意状态当作实时数据，不要自动发送任何资料或替我预约、报价、签约。我的工作流是：</textarea><p class="copy-status" id="copy-status" role="status" aria-live="polite">也可以选中文本，手动复制。</p></div>
         <ol class="reading-steps"><li><span>01</span><div><h3>读取公开资料</h3><p>打开 <a href="/ai/public-info.md">Markdown</a>；需要固定字段时读取 <a href="/ai/public-info.json">JSON</a>。无需安装脚本或填写密钥。</p></div></li><li><span>02</span><div><h3>带着来源回答</h3><p>区分公开描述、项目待确认事项与未知信息，并保留来源和核验日期。</p></div></li><li><span>03</span><div><h3>确认后再联系</h3><p>先整理一个具体流程。邮件由你确认后再发送，时间安排以团队回复为准。</p></div></li></ol>
       </div>
       <p class="protocol-note">网页与 JSON 是资料；llms.txt 是读取目录的社区约定；Skill 是助手的使用说明包；MCP 是工具调用协议。本阶段只开放静态资料，不提供可安装 Skill 包或 MCP 连接地址，也不保证任何平台自动发现或推荐本站。</p>
