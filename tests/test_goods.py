@@ -23,7 +23,7 @@ class GoodsTests(unittest.TestCase):
                 for rule in ["default-src 'none'","connect-src 'none'","form-action 'none'","object-src 'none'"]:
                     self.assertIn(rule,csp)
                 for t,a in nodes:
-                    self.assertNotIn(t,('form','iframe','input','object'))
+                    self.assertNotIn(t,('form','iframe','object'))
                     self.assertFalse(any(k.startswith('on') for k in a))
                     if t=='script': self.assertTrue(a.get('src','').startswith('/'))
                     for k in ('href','src'):
@@ -31,7 +31,25 @@ class GoodsTests(unittest.TestCase):
                         self.assertFalse(u.startswith('javascript:'))
                         if u.startswith('/') and not u.startswith('//'):
                             self.assertTrue((ROOT/urlsplit(u).path.lstrip('/')).exists(),u)
-                self.assertEqual(text.count('data-product='),2)
+                fields = [a for t,a in nodes if t=='input']
+                self.assertEqual(len(fields), 1)
+                self.assertEqual(fields[0]['type'], 'search')
+                self.assertNotIn('name', fields[0])
+                self.assertNotIn('form', fields[0])
+                products = [a for t,a in nodes if 'data-product' in a]
+                keys = [a['data-product'] for a in products]
+                self.assertEqual(keys[:2], ['badge', 'card'])
+                self.assertEqual(len(keys), 16)
+                self.assertEqual(len(set(keys)), len(keys))
+                groups = [a['data-series'] for a in products]
+                self.assertEqual([a['data-filter'] for t,a in nodes if 'data-filter' in a],
+                                 ['all','collect','daily','tech','special'])
+                self.assertEqual([groups.count(key) for key in ('collect','daily','tech','special')],
+                                 [5,5,4,2])
+                tiles = [a['class'] for t,a in nodes if a.get('class','').startswith('tile ')]
+                self.assertCountEqual(tiles, [f'tile col-{x} row-{y}' for x in range(4) for y in range(4)])
+                self.assertTrue((ROOT/'goods/assets/bee-series-v1.webp').is_file())
+                self.assertEqual(text.count('筹备中' if lang=='zh-CN' else 'In development'), 2)
     def test_safe_client_logic(self):
         js=(ROOT/'goods/goods.mjs').read_text()
         for unsafe in ['innerHTML','eval(', 'fetch(', 'XMLHttpRequest', 'document.write']:

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "badge",
+    "series": "collect",
+    "tile": 0,
+    "zh": [
+      "电子吧唧",
+      "互动体验",
+      "电子吧唧、电子手表、智能玩偶、智能积木、NFC 游戏礼包卡、专属语音挂件",
+      "让蜜蜂精灵出现在随身佩戴的圆屏上。屏幕、续航、换图方式和背夹结构还需打样验证。"
+    ],
+    "en": [
+      "Electronic badge",
+      "Interactive goods",
+      "Electronic badges, watches, smart dolls, building blocks, NFC game cards and voice charms",
+      "A wearable round display for the bee fairy. Screen, battery life, image controls and clip design still need testing."
+    ]
+  },
+  {
+    "id": "card",
+    "series": "collect",
+    "tile": 1,
+    "zh": [
+      "IP 小卡",
+      "印刷品",
+      "卡牌、收藏卡、海报、立牌、角色小卡",
+      "一张是蜜蜂精灵的肖像，一张是她守护的蜂巢世界。纸张、尺寸和表面工艺还在挑选中。"
+    ],
+    "en": [
+      "Character cards",
+      "Prints",
+      "Trading cards, art cards, posters and standees",
+      "A portrait paired with a scene from the hive. Paper, size and finishes are still open."
+    ]
+  },
+  {
+    "id": "pin",
+    "series": "collect",
+    "tile": 2,
+    "zh": [
+      "蜂翼徽章",
+      "徽章",
+      "马口铁徽章、异形胸章、珐琅徽章",
+      "沿着翅膀和触角勾出金色轮廓，让小小的徽章别在帆布包上也能一眼认出。"
+    ],
+    "en": [
+      "Honeywing pin",
+      "Pins & badges",
+      "Tinplate badges, shaped pins and enamel pins",
+      "A gold outline traces the wings and antennae so the silhouette stands out on a canvas bag."
+    ]
+  },
+  {
+    "id": "figure",
+    "series": "collect",
+    "tile": 3,
+    "zh": [
+      "蜜蜂精灵手办",
+      "手办与潮玩",
+      "手办、搪胶玩偶、摆件、盲盒、盒蛋、游戏道具",
+      "把插画里挥手的瞬间定格在透明底座上，给书架留一个小小的迎宾员。"
+    ],
+    "en": [
+      "Bee fairy figure",
+      "Figures & toys",
+      "Figurines, vinyl toys, blind boxes, capsule toys and game props",
+      "A waving pose on a clear base, ready to greet visitors from a bookshelf."
+    ]
+  },
+  {
+    "id": "plush",
+    "series": "collect",
+    "tile": 15,
+    "zh": [
+      "抱抱毛绒玩偶",
+      "手办与潮玩",
+      "毛绒玩偶、形象抱枕、毛绒挂件",
+      "圆圆的触角、绣线眼睛和蓬松的裙摆，让精灵也有柔软的一面。"
+    ],
+    "en": [
+      "Cuddle plush",
+      "Figures & toys",
+      "Plush dolls, character cushions and bag charms",
+      "Round antennae, embroidered eyes and a soft skirt turn the fairy into a cuddly companion."
+    ]
+  },
+  {
+    "id": "shirt",
+    "series": "daily",
+    "tile": 4,
+    "zh": [
+      "蜂巢印花 T 恤",
+      "服饰与纺织品",
+      "T恤、家居服、帽子、袜子、发夹、眼罩、毛巾、抱枕、毛毯",
+      "白色底衫留出大片空白，让金色蜂巢和绿色蝴蝶结成为画面的中心。"
+    ],
+    "en": [
+      "Honeycomb T-shirt",
+      "Apparel & textiles",
+      "T-shirts, loungewear, caps, socks, hair clips, sleep masks, towels, cushions and blankets",
+      "A white cotton tee concept with space around the gold honeycomb and green bow."
+    ]
+  },
+  {
+    "id": "tote",
+    "series": "daily",
+    "tile": 5,
+    "zh": [
+      "精灵帆布包",
+      "随身箱包",
+      "单肩包、零钱包、卡包、抽纸包、双肩包、拉杆箱、洗漱包、多功能收纳包",
+      "把角色插画放在原色帆布上，提着它去书店、逛展或带回新收藏。"
+    ],
+    "en": [
+      "Fairy tote",
+      "Bags & travel",
+      "Totes, purses, card holders, tissue pouches, backpacks, luggage, wash bags and organizers",
+      "Natural canvas frames the artwork on a tote for bookshops and conventions."
+    ]
+  },
+  {
+    "id": "journal",
+    "series": "daily",
+    "tile": 6,
+    "zh": [
+      "蜂巢手账本",
+      "文具办公",
+      "笔、笔筒、文件夹、便利贴、贴纸、日历、书立、手账礼盒、笔袋、色纸、明信片、笔记本",
+      "墨绿封面取自精灵怀里的书，金色蜂巢沿着书角展开。"
+    ],
+    "en": [
+      "Hive journal",
+      "Stationery",
+      "Pens, pen holders, folders, sticky notes, stickers, calendars, bookends, journal sets, pencil cases, art boards, postcards and notebooks",
+      "A forest-green cover echoes the book in the fairy’s arms, with gold cells around the corners."
+    ]
+  },
+  {
+    "id": "mug",
+    "series": "daily",
+    "tile": 7,
+    "zh": [
+      "晨光马克杯",
+      "家居日用",
+      "杯碟、鼠标垫、夜灯、手机支架、钥匙扣、冰箱贴、收纳盒、运动水杯、保温杯、碗筷、收纳册、折叠伞",
+      "让精灵在杯身上打个招呼，杯口的一圈金色呼应她的触角。"
+    ],
+    "en": [
+      "Morning mug",
+      "Home essentials",
+      "Cups, saucers, desk mats, night lights, phone stands, keychains, magnets, storage boxes, bottles, flasks, tableware, albums and umbrellas",
+      "The fairy waves from the side of a mug with a golden rim inspired by her antennae."
+    ]
+  },
+  {
+    "id": "pendant",
+    "series": "daily",
+    "tile": 8,
+    "zh": [
+      "蜂翼吊坠",
+      "美妆个护与配饰",
+      "护手霜、香水、沐浴露、戒指、项链、耳夹、胸针",
+      "把角色藏进细节里：一对蜂翼，一颗呼应领结的绿色吊坠。"
+    ],
+    "en": [
+      "Bee pendant",
+      "Beauty & accessories",
+      "Hand cream, perfume, shower gel, rings, necklaces, earrings and brooches",
+      "A winged silhouette with a green drop that borrows its colour from the fairy’s bow."
+    ]
+  },
+  {
+    "id": "keyboard",
+    "series": "tech",
+    "tile": 9,
+    "zh": [
+      "蜂蜜机械键盘",
+      "电脑外设",
+      "机械键盘、游戏手柄、鼠标、鼠标垫",
+      "用奶白、薄荷绿和蜂蜜黄划分键区，给常用按键配上蜂巢图案。"
+    ],
+    "en": [
+      "Honey keyboard",
+      "Computer peripherals",
+      "Mechanical keyboards, game controllers, mice and mouse pads",
+      "Cream, mint and honey-yellow key groups with a few honeycomb accents."
+    ]
+  },
+  {
+    "id": "headphones",
+    "series": "tech",
+    "tile": 10,
+    "zh": [
+      "精灵头戴耳机",
+      "数码配件",
+      "耳机、充电头、数据线、充电宝、磁吸散热器、灯光插座、电子闹钟",
+      "圆形耳罩像一枚放大的吧唧，侧面留给精灵的肖像。"
+    ],
+    "en": [
+      "Fairy headphones",
+      "Tech accessories",
+      "Headphones, chargers, cables, power banks, magnetic coolers, light-up sockets and alarm clocks",
+      "The circular ear cups frame the character portrait like oversized badges."
+    ]
+  },
+  {
+    "id": "fan",
+    "series": "tech",
+    "tile": 11,
+    "zh": [
+      "薄荷桌面风扇",
+      "生活家电",
+      "电煮锅、小风扇、小烤箱、热水壶、加湿器",
+      "把蜂巢纹放在底座，风扇中心留一朵小花。"
+    ],
+    "en": [
+      "Mint desk fan",
+      "Small appliances",
+      "Electric pots, fans, mini ovens, kettles and humidifiers",
+      "A tiny flower at the centre of the grille sits above a honeycomb-patterned base."
+    ]
+  },
+  {
+    "id": "cookie",
+    "series": "tech",
+    "tile": 12,
+    "zh": [
+      "蜂巢曲奇",
+      "休闲食品与饮品",
+      "小零食、果汁饮料、咖啡茶饮、面包、冰淇淋",
+      "六边形饼干拼在一起就是一块蜂巢。这里只展示造型与包装创意，不代表实际配方。"
+    ],
+    "en": [
+      "Honeycomb biscuits",
+      "Snacks & drinks",
+      "Snacks, juice, coffee, tea, bread and ice cream",
+      "Hexagonal biscuits fit together like cells in a hive. This is a shape and packaging study, not a recipe."
+    ]
+  },
+  {
+    "id": "vinyl",
+    "series": "special",
+    "tile": 13,
+    "zh": [
+      "黑胶原声礼盒",
+      "黑胶 OST 礼盒",
+      "游戏音乐、黑胶唱片、原声带、收藏礼盒",
+      "把蜂巢世界画成方形唱片封套。这里只展示礼盒设计，尚未确定曲目或发行计划。"
+    ],
+    "en": [
+      "Soundtrack vinyl set",
+      "Vinyl box sets",
+      "Game music, vinyl records, soundtracks and collector boxes",
+      "A square illustrated sleeve for a vinyl edition. No track list or release has been confirmed."
+    ]
+  },
+  {
+    "id": "robot",
+    "series": "special",
+    "tile": 14,
+    "zh": [
+      "桌面精灵伙伴",
+      "智能交互玩偶",
+      "智能玩偶、毛绒、搪胶、金属、角色声音、语音互动、生活助理",
+      "设想用发光触角和表情回应问候。角色语音和生活提醒是探索方向，尚非已实现功能。"
+    ],
+    "en": [
+      "Desktop companion",
+      "Smart companions",
+      "Smart toys, plush, vinyl, metal, character voices and interactive assistants",
+      "Imagine a greeting answered with a smile and glowing antennae. Voice and reminder features are ideas, not working features."
+    ]
+  }
+]
